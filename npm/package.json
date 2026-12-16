@@ -4,6 +4,8 @@
   "private": true,
   "description": "Fixture for the PR cooldown security-fix integration test",
   "dependencies": {
+    "cross-spawn": "7.1.0",
+    "@types/node": "26.6.12",
     "left-pad": "1.3.0"
   }
 }
